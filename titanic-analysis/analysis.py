@@ -56,7 +56,7 @@ def age_group(age):
         return "Old"  
 data["Age_group"] = data["Age"].apply(age_group)
 print(data.groupby("Age_group")["Survived"].mean())
-# Insight : Adults had higher survival rates compared to Children and old poeple had very low survival chance
+# Insight : Children had higher survival rates compared to Adults and old poeple had very low survival chance
 
 # Fare correlation
 print(data["Fare"].corr(data["Survived"]))
