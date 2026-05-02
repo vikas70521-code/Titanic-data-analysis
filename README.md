@@ -19,7 +19,7 @@ Analyze the Titanic dataset to identify factors that influence passenger surviva
 ## Key Insights
 - Female had significantly higher survival rate than males
 - 1st class passengers had better survival chances
-- Adult had higher survival rate compared to Children
+- Children had higher survival rate compared to Adults
 - Fare shows slight positive correlation with survival
 
 ## Tools used
